@@ -1,0 +1,16 @@
+# Dados sensíveis — nunca vão para o repositório remoto
+private/
+
+# Configurações locais do Obsidian
+# Remova o comentário abaixo se NÃO quiser versionar plugins e temas
+# .obsidian/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.temp
+~$*
