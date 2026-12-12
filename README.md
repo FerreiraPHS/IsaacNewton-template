@@ -7,7 +7,7 @@ Um segundo cérebro em Markdown para **escritórios de contabilidade**. Registre
 1. Abra [`vault-template/`](vault-template/README.md) como vault no Obsidian ou como pasta de trabalho em outro editor. Se copiar a pasta, mantenha a estrutura interna.
 2. Preencha o [perfil do escritório](vault-template/memory/context/perfil.md) e as [preferências da equipe](vault-template/memory/context/preferencias.md).
 3. Para uma consulta pontual, comece pelo [mapa de consulta](vault-template/memory/mapa-de-consulta.md). Para um agente com acesso à pasta, a entrada é [`AGENTS.md`](vault-template/AGENTS.md).
-4. Antes de usar dados reais, rode o [exemplo fictício de fechamento diário](vault-template/examples/fechamento-diario/README.md) em um chat novo. Ele funciona com leitura de arquivos, sem conectores, automações ou plugins obrigatórios.
+4. Antes de usar dados reais, teste um exemplo em um chat novo: [fechamento diário](vault-template/examples/fechamento-diario/README.md) ou [fechamento contábil mensal](vault-template/examples/fechamento-mensal/README.md). Ambos funcionam com leitura de arquivos, sem conectores, automações ou plugins obrigatórios.
 
 ## O que fica no cérebro
 
