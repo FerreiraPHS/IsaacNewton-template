@@ -1,24 +1,24 @@
 # IsaacNewton Template
 
-Um segundo cérebro em Markdown para **escritórios de contabilidade**. Registre decisões, procedimentos e pendências para que a equipe — e agentes autorizados — consiga retomar o trabalho sem reconstruir todo o contexto.
+Um segundo cérebro em **pastas e arquivos Markdown**, pensado para escritórios de contabilidade. A equipe abre uma pasta, lê o que precisa e retoma o trabalho. O Obsidian é uma opção de navegação, não um pré-requisito.
 
 ## Comece aqui
 
-1. Abra [`vault-template/`](vault-template/README.md) como vault no Obsidian ou como pasta de trabalho em outro editor. Se copiar a pasta, mantenha a estrutura interna.
-2. Preencha o [perfil do escritório](vault-template/memory/context/perfil.md) e as [preferências da equipe](vault-template/memory/context/preferencias.md).
-3. Para uma consulta pontual, comece pelo [mapa de consulta](vault-template/memory/mapa-de-consulta.md). Para um agente com acesso à pasta, a entrada é [`AGENTS.md`](vault-template/AGENTS.md).
-4. Antes de usar dados reais, teste um exemplo em um chat novo: [fechamento diário](vault-template/examples/fechamento-diario/README.md) ou [fechamento contábil mensal](vault-template/examples/fechamento-mensal/README.md). Ambos funcionam com leitura de arquivos, sem conectores, automações ou plugins obrigatórios.
+1. Baixe pelo GitHub em **Code → Download ZIP** e copie apenas a pasta `vault-template/` para o local de trabalho. Ela funciona numa pasta local ou uma pasta sincronizada e de acesso restrito aprovada pela equipe.
+2. Abra o [README da pasta de trabalho](vault-template/README.md) no seu editor. Se preferir Obsidian, abra a mesma pasta como vault.
+3. Comece com uma [captura](vault-template/inbox/README.md) ou copie a [pasta-modelo](vault-template/_templates/pasta-de-trabalho/README.md) para um trabalho com documentos, entregável e revisão.
 
-## O que fica no cérebro
+## Use com a IA de sua escolha
 
-| Fonte | O que guarda |
-| --- | --- |
-| [Contexto](vault-template/memory/context/perfil.md) | Áreas, responsabilidades e práticas da equipe. |
-| [Projetos](vault-template/memory/projects/) | Notas de processos e estado confirmado de cada frente. |
-| [Sessões](vault-template/memory/sessions/) | O que foi confirmado e decidido em cada dia. |
-| [Pendências](vault-template/memory/pendencias.md) | Ações confirmadas que ainda precisam de resolução. |
-| [Inbox](vault-template/inbox/) | Capturas a conciliar, ainda sem valor de confirmação. |
+A pasta funciona com Codex, Claude, Gemini e chats comuns. A diferença é o acesso: quem só lê pode consultar e preparar notas; quem também tem permissão de escrita pode salvá-las no lugar certo. No [guia do README](vault-template/README.md#usar-com-ia) estão os passos para cada opção, sem instalação de plugins nem dependência de fornecedor.
 
-Em uso real, mantenha o vault da equipe em ambiente de acesso restrito. Este repositório público contém apenas estrutura e exemplos inventados. Não copie para cá dados de clientes, credenciais, documentos fiscais ou de folha.
+Anexos de chat, fontes acessadas por conectores e tabelas de resumos seguem o [mesmo caminho de triagem](vault-template/inbox/README.md). O conteúdo precisa estar acessível e legível. Enviar um arquivo ao chat não o incorpora automaticamente à pasta.
 
-O desenho dos guias de rotina e do teste em chat novo foi inspirado no [ICM Architect](https://github.com/RinDig/icm-architect). O [guia original](docs/guia-original.md) foi mantido para referência histórica; as instruções vigentes são as da pasta `vault-template/`.
+## Exemplos para experimentar
+
+- [Pasta de trabalho com entrada, saída e revisão](vault-template/examples/pasta-de-trabalho/README.md)
+- [Fechamento diário fictício](vault-template/examples/fechamento-diario/README.md)
+- [Fechamento contábil mensal fictício](vault-template/examples/fechamento-mensal/README.md)
+- [Triagem de anexo, conector e tabela](vault-template/examples/entrada-de-documentos/README.md)
+
+Este repositório é público e contém apenas estrutura e exemplos inventados. Mantenha registros reais no ambiente restrito do escritório. O desenho se inspira no [ICM Architect](https://github.com/RinDig/icm-architect); o [guia original](docs/guia-original.md) fica preservado como referência histórica.
