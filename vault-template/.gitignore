@@ -1,5 +1,7 @@
-# Dados sensíveis — nunca vão para o repositório remoto
+# Exclusões preventivas; não substituem controles de acesso
 private/
+.env
+.env.*
 
 # Configurações locais do Obsidian
 # Remova o comentário abaixo se NÃO quiser versionar plugins e temas
@@ -14,3 +16,4 @@ desktop.ini
 *.tmp
 *.temp
 ~$*
+

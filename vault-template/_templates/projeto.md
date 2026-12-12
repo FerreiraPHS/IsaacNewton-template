@@ -1,40 +1,27 @@
 ---
-criado: <% tp.date.now("YYYY-MM-DD") %>
-atualizado: <% tp.date.now("YYYY-MM-DD") %>
+tipo: projeto
+status: modelo
 tags: [projeto]
-status: ativo
-tipo: nota-viva
 ---
 
-# <% tp.file.title %>
+# Nome da frente ou do processo
 
-> Descrição em uma linha.
+> Objetivo e escopo em uma frase.
 
-## Verdade atual
+## Estado confirmado
 
-Estado atual do projeto — fase, o que está em andamento, o que está bloqueado.
+Indique o que se sabe, a data da evidência e o que ela comprova. Não confunda previsão, execução e entrega.
 
-## Identificação
+## Referências
 
-- **Cliente / contraparte:** 
-- **Etapa:** 
+- **Identificação:** código interno da frente ou cliente, se necessário e autorizado.
+- **Papel de revisão ou aprovação:** preencher.
+- **Documento ou sistema oficial:** aponte para a referência autorizada sem copiar dados do cliente.
 
-## Pessoas envolvidas
+## Ações abertas
 
-- **Nome** — papel
+Aponte para os itens pertinentes da fila em `memory/pendencias.md`, sem contar a mesma ação duas vezes.
 
-## Materiais arquivados
+## Histórico
 
-- [[link-para-private/|Documento relevante]]
-
-## Open threads
-
-- [ ] 
-
-## Timeline
-
-- <% tp.date.now("YYYY-MM-DD") %> — Nota criada.
-
-## Notas relacionadas
-
-- 
+- AAAA-MM-DD — o que mudou e link para a fonte ou sessão.
