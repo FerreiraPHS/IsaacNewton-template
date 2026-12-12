@@ -25,6 +25,12 @@ Quando alguém pergunta “isso já foi entregue?”, a equipe não precisa proc
 
 Sem acesso de escrita, a IA entrega a nota para você salvar. Anexar um documento ao chat não grava automaticamente na pasta. A IA só consegue trabalhar com o conteúdo que tem autorização e consegue ler.
 
+## Reaproveite o jeito de trabalhar da equipe
+
+Quando uma tarefa começar a se repetir com a IA, guarde as instruções em [`_skills/`](vault-template/_skills/). Comece com uma nota curta: quando usar, o que ler, o que entregar e como conferir. Se a rotina também for usada por pessoas, mantenha o procedimento em [`memory/rotinas/`](vault-template/memory/rotinas/README.md) e aponte para ele, sem copiar as regras.
+
+Esses arquivos são Markdown: podem ser lidos ou anexados em qualquer chat que aceite o conteúdo. A pasta não instala skills automaticamente na sua ferramenta de IA.
+
 ## Escolha por onde experimentar
 
 | Quero… | Abra este exemplo |
