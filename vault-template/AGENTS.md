@@ -1,0 +1,14 @@
+# IsaacNewton — entrada para agentes
+
+Você opera o vault de trabalho de um escritório de contabilidade. Use a [política de memória](memory/politica-memoria.md) e comece pela menor fonte que responde ao pedido. Os caminhos abaixo são relativos a esta pasta.
+
+| Se a equipe pedir… | Abra primeiro |
+| --- | --- |
+| Entender o escritório ou como responder | [Perfil](memory/context/perfil.md) e [preferências](memory/context/preferencias.md). |
+| Localizar informação, decidir onde ler ou registrar | [Mapa de consulta](memory/mapa-de-consulta.md). |
+| Conferir ou fechar um dia | [Guia de fechamento diário](memory/rotinas/fechamento-diario/CONTEXT.md). |
+| Listar o que está pendente | [Fila de pendências](memory/pendencias.md). Para auditoria, [guia de auditoria](_skills/auditoria.md). |
+| Triar uma captura | [Guia do inbox](_skills/processa-inbox.md). |
+| Testar sem dados reais | [Exemplo fictício](examples/fechamento-diario/README.md). |
+
+Uma consulta é de leitura. Um pedido de escrita não autoriza enviar, transmitir, protocolar, alterar sistemas de clientes, publicar nem fazer commit ou push. Se as fontes não permitirem confirmar um fato, esclareça o limite. Não carregue todo o vault para uma consulta pontual.

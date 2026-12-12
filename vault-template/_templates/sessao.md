@@ -1,29 +1,29 @@
 ---
-criado: <% tp.date.now("YYYY-MM-DD") %>
-tags: [sessao]
-status: ativo
+data: AAAA-MM-DD
+tipo: sessao
+status: em-andamento
+tags: [fechamento-diario]
 ---
 
-# Sessão — <% tp.date.now("DD/MM/YYYY") %>
+# Sessão — AAAA-MM-DD
 
-## O que aconteceu
+## Fatos confirmados
 
-Resumo narrativo do dia — o que foi feito, o que foi discutido, o que foi decidido.
-Escreva no passado. Esta seção não é editada depois de fechada.
+- Fato e sua fonte; indique a data efetiva, se conhecida.
 
-## Decisões tomadas
+## Decisões e notas atualizadas
 
-- Lista de decisões relevantes tomadas nesta sessão.
+- Decisão ou ajuste e link para a nota canônica.
 
-## Notas criadas ou atualizadas
+## Confirmação em curso
 
-- [[nota-x]] — o que mudou
-- [[nota-y]] — o que foi criado
+- Anote somente a pergunta material, se houver, a ordem das opções e, ao receber, a resposta literal.
+- Não marque o dia como fechado enquanto houver confirmação bloqueante.
 
-## Open threads que surgiram
+## Ações que seguem abertas
 
-- [ ] Itens novos que não cabem em nenhuma nota existente ainda.
+- Na sessão em `memory/sessions/`, aponte para `../pendencias.md`, sem copiar a lista inteira.
 
-## Notas relacionadas
+## Conclusão
 
-- 
+- Preencha só após verificar os registros. Quando o dia fechar, inclua `<!-- fechamento-dia:AAAA-MM-DD -->` com a data abrangida.

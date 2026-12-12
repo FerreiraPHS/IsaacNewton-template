@@ -1,62 +1,10 @@
----
-criado: AAAA-MM-DD
-tags: [vault, segundo-cerebro]
-status: ativo
----
+# Segundo cérebro do escritório
 
-# <NOME DO VAULT>
+Este vault guarda contexto, decisões e registros de trabalho. Não substitui o sistema contábil, a conferência profissional ou a aprovação de quem responde pela entrega.
 
-> Segundo cérebro de <SEU NOME> — memória externalizada em texto plano,
-> versionada em Git, operada com e sem agentes de IA.
+- **Para configurar:** preencha o [perfil](memory/context/perfil.md) e as [preferências da equipe](memory/context/preferencias.md).
+- **Para consultar:** siga o [mapa de consulta](memory/mapa-de-consulta.md). O [AGENTS.md](AGENTS.md) orienta quem usa um agente de IA.
+- **Para fechar o dia:** abra o [guia de fechamento diário](memory/rotinas/fechamento-diario/CONTEXT.md) e a [fila de pendências](memory/pendencias.md).
+- **Para experimentar:** use o [caso fictício](examples/fechamento-diario/README.md) sem escrever no vault.
 
----
-
-## Projetos ativos
-
-```dataview
-TABLE atualizado, status
-FROM "memory/projects"
-WHERE status = "ativo"
-SORT atualizado DESC
-```
-
----
-
-## Open threads recentes
-
-```dataview
-TASK
-FROM "memory/projects"
-WHERE !completed
-LIMIT 20
-```
-
----
-
-## Estrutura
-
-```
-memory/
-├── context/     ← quem você é, preferências, decisões
-├── projects/    ← projetos ativos
-├── entities/    ← pessoas, tecnologias, conceitos
-└── sessions/    ← log diário de sessões
-
-inbox/           ← captura sem estrutura
-attachments/     ← arquivos de apoio não sensíveis
-private/         ← dados sensíveis (.gitignore)
-_templates/      ← templates canônicos
-_skills/         ← instruções para agentes de IA
-```
-
----
-
-## Como usar
-
-1. Leia o `CLAUDE.md` antes de começar — ele define o protocolo.
-2. Preencha `memory/context/perfil.md` e `memory/context/preferencias.md`.
-3. Para cada projeto, crie `memory/projects/<projeto>/README.md`.
-4. Ao final de cada sessão, registre em `memory/sessions/AAAA-MM-DD.md`.
-5. Faça commit com mensagem descritiva.
-
-Guia completo: [IsaacNewton Template](https://github.com/FerreiraPHS/IsaacNewton-template)
+Use o [modelo de sessão](_templates/sessao.md) e o [modelo de projeto](_templates/projeto.md) quando precisar criar notas. O fluxo mínimo funciona em qualquer leitor de Markdown, sem Dataview ou Templater. Para uso real, mantenha o ambiente restrito e siga a [política de memória](memory/politica-memoria.md).

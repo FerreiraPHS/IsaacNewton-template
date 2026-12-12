@@ -1,31 +1,12 @@
 ---
-criado: AAAA-MM-DD
-atualizado: AAAA-MM-DD
-tags: [contexto, preferencias]
-status: ativo
+tipo: preferencias
+status: modelo
+tags: [contexto, equipe]
 ---
 
-# Preferências
+# Preferências da equipe
 
-## Como gosto de receber informação
-
-? — preencher:
-- Nível de detalhe preferido: direto / completo / com contexto
-- Formato preferido: prosa / bullet points / tabelas
-- Tom: formal / direto / conversacional
-
-## O que me irrita
-
-? — preencher: comportamentos de agentes que fazem você perder tempo.
-
-## Rituais e hábitos
-
-? — preencher: padrões de trabalho que o agente deve respeitar.
-
-## Glossário pessoal
-
-Termos que uso com significado específico:
-
-| Termo | O que significa para mim |
-|---|---|
-| ? | ? |
+- **Resposta de status:** informe primeiro o resultado, depois a fonte e a ação que falta.
+- **Dúvidas:** se a resposta mudar o fechamento, pergunte uma coisa por vez. Não repita confirmação já registrada.
+- **Datas:** use o fuso do escritório quando estiver configurado e distinga data do fato, do registro e do prazo.
+- **Formato, termos internos e aprovação por área:** a definir com a equipe.

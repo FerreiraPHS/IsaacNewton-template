@@ -1,29 +1,16 @@
 ---
-criado: AAAA-MM-DD
-atualizado: AAAA-MM-DD
-tags: [contexto, perfil]
-status: ativo
+tipo: perfil
+status: modelo
+tags: [contexto, escritorio]
 ---
 
-# Perfil
+# Perfil do escritório
 
-## Quem sou
+Preencha apenas informações necessárias e autorizadas para a equipe.
 
-? — preencher: nome, localização, área de atuação principal.
+- **Nome interno, escopo e serviços:** a definir.
+- **Áreas e papéis de revisão e aprovação:** a definir.
+- **Sistemas oficiais por rotina:** a definir; indique onde verificar sem expor credenciais ou dados de clientes.
+- **Fuso horário, calendário e períodos operacionais:** a definir.
 
-## O que faço hoje
-
-? — preencher: principais atividades, papéis e projetos ativos.
-
-## Stack / ferramentas
-
-? — preencher: tecnologias, apps e plataformas que uso no dia a dia.
-
-## Histórico curto
-
-? — preencher: trajetória relevante em 2-3 parágrafos.
-Não é currículo — é contexto para entender decisões passadas.
-
-## Como penso sobre trabalho
-
-? — preencher: perspectivas e valores que influenciam suas decisões.
+Use papéis ou equipes para orientar rotinas. Não inclua identificadores reais de clientes, nomes de colaboradores ou documentos sensíveis neste template público.
