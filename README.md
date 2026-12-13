@@ -37,7 +37,7 @@ Esses arquivos são Markdown: podem ser lidos ou anexados em qualquer chat que a
 | --- | --- |
 | Transformar um anexo, um documento e uma tabela em notas com fonte | [Triagem de documentos](vault-template/examples/entrada-de-documentos/README.md) |
 | Saber o que falta confirmar hoje | [Fechamento diário](vault-template/examples/fechamento-diario/README.md) |
-| Entender onde um fechamento mensal parou | [Fechamento contábil mensal](vault-template/examples/fechamento-mensal/README.md) |
+| Revisar um fechamento mensal com IA | [Skill de revisão](vault-template/_skills/revisar-fechamento-mensal/SKILL.md) · [Exercício fictício](vault-template/examples/fechamento-mensal/README.md) |
 | Passar um trabalho adiante sem explicar tudo de novo | [Pasta de trabalho](vault-template/examples/pasta-de-trabalho/README.md) |
 
 O Fio Contábil guarda a memória do trabalho. Não substitui o sistema contábil, a revisão profissional ou a aprovação de quem responde pela entrega. Este repositório é público e só contém modelos e dados fictícios. Mantenha os registros reais em ambiente restrito e compartilhe com a IA apenas o necessário e autorizado.

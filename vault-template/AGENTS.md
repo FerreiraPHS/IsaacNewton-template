@@ -7,7 +7,7 @@ Você opera o vault de trabalho de um escritório de contabilidade. Use a [polí
 | Entender o escritório ou como responder | [Perfil](memory/context/perfil.md) e [preferências](memory/context/preferencias.md). |
 | Localizar informação, decidir onde ler ou registrar | [Mapa de consulta](memory/mapa-de-consulta.md). |
 | Conferir ou fechar um dia | [Guia de fechamento diário](memory/rotinas/fechamento-diario/CONTEXT.md). |
-| Conferir ou fechar uma competência contábil | [Guia de fechamento mensal](memory/rotinas/fechamento-mensal/CONTEXT.md). |
+| Conferir ou fechar uma competência contábil | [Skill de revisão mensal](_skills/revisar-fechamento-mensal/SKILL.md). Para o procedimento da equipe, abra o [guia de fechamento mensal](memory/rotinas/fechamento-mensal/CONTEXT.md). |
 | Listar o que está pendente | [Fila de pendências](memory/pendencias.md). Para auditoria, [guia de auditoria](_skills/auditoria.md). |
 | Capturar uma ideia ou incorporar anexos, conectores e tabelas | [Entrada do inbox](inbox/README.md); para triagem, [procedimento](_skills/processa-inbox.md). |
 | Criar ou retomar um trabalho | [Projetos](memory/projects/README.md); abra o README da frente antes de ler as entradas ou as saídas. |
